@@ -1,0 +1,5 @@
+Node is a package that allows JavaScript to do things outside of a browser context. It was originally designed for network tasks as a node in a network, but it lends itself well to all kinds of scripting tasks. It has some built in modules like `fs` that allow the user to make changes to their filesystem. Additionally modules can be downloaded from NPM that allow for a wide variety of uses. Unless told explicitly not to, it operates asynchronously.
+
+In Chapter 20 of _Eloquent JavaScript_, we build an http server that is capable of reading (GET), creating (PUT), and deleting (DELETE) files on our system, starting (and only allowed to go down from there) at the directory at which the `node http-server.js` command is called.
+
+My repo: [ch20](https://github.com/andavi/eloquent-javascript/tree/master/ch20-node)
