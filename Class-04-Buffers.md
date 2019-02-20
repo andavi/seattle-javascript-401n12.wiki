@@ -1,0 +1,1 @@
+The Node Buffer Basics article was actually really well explained. I knew that buffers were some type of data stream, but not about the interactions between a slower input / faster output and vice versa. The bus analogy was a good one too.
