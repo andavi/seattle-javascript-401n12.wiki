@@ -1,0 +1,1 @@
+It's important to keep your components composed in such a way that they are maintainable and make the best use of the top down data flow approach of React. 
